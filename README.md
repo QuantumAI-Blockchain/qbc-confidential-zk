@@ -1,4 +1,4 @@
-# qbc-confidential-zk — peer-review artifacts
+# qbc-confidential-zk: peer-review artifacts
 
 Reference implementations and test artifacts for the paper **"Post-Quantum Confidential
 Transactions with In-Runtime STARK Verification on a Sovereign Layer-1"** (`PAPER.md`).
